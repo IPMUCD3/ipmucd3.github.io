@@ -1,17 +1,15 @@
 ---
 title: "Events"
 permalink: /events/
-last_modified_at: 2026-09-20
+last_modified_at: 2026-12-17
 layout: single
 toc: true
 toc_sticky: true
 ---
 
 ## Upcoming events
-**Toward a Complete Census of AGN with Large Field Surveys: Emerging Results from Subaru PFS**
-[Website](https://indico.ipmu.jp/event/525/){:target=`_blank`}\
-November 16-20, 2026, Kavli IPMU, Kashiwa, Japan
 
+No workshops are scheduled at the moment. New events will be announced here; see also the [Kavli IPMU seminar calendar](https://research.ipmu.jp/seminar/?mode=seminar_coming){:target=`_blank`}.
 
 ## Hack Friday 
 <!--
@@ -62,6 +60,10 @@ Organizer: Kevin McCarthy--->
 
 ## Past Events
 
+**Toward a Complete Census of AGN with Large Field Surveys: Emerging Results from Subaru PFS**
+[Website](https://indico.ipmu.jp/event/525/){:target=`_blank`}\
+November 16-20, 2026, Kavli IPMU, Kashiwa, Japan
+
 **Simulations of Galaxy Evolution: Advancements, Revolutions and Struggles (Simulations GEARS)**
 [Website](https://indico.ipmu.jp/event/526/){:target=`_blank`}\
 November 2-6, 2026, Kavli IPMU, Kashiwa, Japan
@@ -93,7 +95,7 @@ April 24, 2026, Kavli IPMU, Kashiwa, Japan
 March 16-19, 2026, Kavli IPMU, Japan
 
 **LiteBIRD collaboration meeting** \
-January, 2025, Kavli IPMU, Kashiwa, Japan
+January, 2026, Kavli IPMU, Kashiwa, Japan
 
 **Dark Matter & Black Holes** 
 [Website](https://indico.ipmu.jp/event/464/){:target=`_blank`}\

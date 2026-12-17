@@ -2,7 +2,7 @@
 permalink: /a3net/
 redirect_from:
   - /a3n/
-last_modified_at: 2026-02-06
+last_modified_at: 2026-12-17
 layout: single
 toc: true
 toc_sticky: true
@@ -17,9 +17,10 @@ The **AstroAI Asian Network ([A<sup>3</sup> Net](https://cd3.ipmu.jp/a3n/))** pr
 
 We organize annual summer schools, hosted at member institutes. Targeting students and early-career researchers, this one-week program includes theoretical lectures, hands-on exercises, and collaborative projects. Participants will explore the latest advancements in AI/ML techniques and their applications in solving complex astrophysical problems. 
 
-A<sup>3</sup> Net summer school 2026 in Taipei is already here! [A<sup>3</sup> Net summer school 2026](https://cd3.ipmu.jp/a3n_Aug2026) (Taipei, Taiwan)
+The 2027 school will be announced here.
 
 Past schools: \
+[A<sup>3</sup> Net summer school 2026](https://cd3.ipmu.jp/a3n_Aug2026) (Taipei, Taiwan)\
 [A<sup>3</sup> Net summer school 2025](https://cd3.ipmu.jp/a3n_Aug2025) (Seoul, South Korea)\
 [A<sup>3</sup> Net summer school 2024](https://cd3.ipmu.jp/a3n_Sep2024) (Osaka, Japan)
 
