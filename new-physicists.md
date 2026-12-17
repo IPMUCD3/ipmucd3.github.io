@@ -66,7 +66,7 @@ Building on what we heard at the workshop, we ran a large-scale international su
 
 ## Results
 
-Our first two papers are available as preprints. Both draw on the project survey of physics researchers (24 August – 28 October 2026). They have not yet been peer reviewed; findings are provisional and the conclusions may change.
+Our first two papers are available as preprints. Both draw on the project's international survey of physics researchers. They have not yet been peer reviewed; findings are provisional and the conclusions may change.
 
 ### In the age of AI, mentees value human mentorship and foundational learning more than mentors
 
